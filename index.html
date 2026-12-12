@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00a2ff">
+  <title>LuckyBlox — 2021 Era</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="nav wrap">
+    <a class="brand" href="#home"><span class="brand-mark">🍀</span> LuckyBlox</a>
+    <nav class="main-nav">
+      <a href="#home">Главная</a><a href="#games">Игры</a><a href="#profile">Профиль</a>
+    </nav>
+    <div id="account-area" class="account-area">
+      <button class="btn btn-light" data-open="login">Войти</button>
+      <button class="btn btn-blue" data-open="register">Регистрация</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <span class="eyebrow">THE CLASSIC FEELING IS BACK</span>
+      <h1>Твоя игровая вселенная<br>в стиле 2021 года.</h1>
+      <p>Открывай игры, создавай профиль и возвращайся в атмосферу классического Roblox.</p>
+      <a class="btn btn-white" href="#games">Исследовать игры</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="cube cube-one">🍀</div><div class="cube cube-two">★</div>
+      <div class="cube cube-three">🎮</div>
+    </div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="section-heading"><div><span class="eyebrow blue">DISCOVER</span><h2>Популярные игры</h2></div><span class="muted">Подборка LuckyBlox</span></div>
+    <div class="games-grid">
+      <article class="game-card"><div class="game-thumb thumb-city">🏙️</div><div class="game-body"><h3>Brookhaven RP</h3><p>Ролевая игра • Фанатская карточка</p><span class="game-meta">👥 Популярная</span></div></article>
+      <article class="game-card"><div class="game-thumb thumb-pets">🐾</div><div class="game-body"><h3>Adopt Me!</h3><p>Питомцы • Фанатская карточка</p><span class="game-meta">⭐ Классика</span></div></article>
+      <article class="game-card"><div class="game-thumb thumb-adventure">🐉</div><div class="game-body"><h3>Blox Fruits</h3><p>Приключения • Фанатская карточка</p><span class="game-meta">⚔️ Приключения</span></div></article>
+      <article class="game-card"><div class="game-thumb thumb-action">🎯</div><div class="game-body"><h3>Arsenal</h3><p>Экшен • Фанатская карточка</p><span class="game-meta">🔥 Экшен</span></div></article>
+    </div>
+    <p class="notice">Это демонстрационные карточки. Игровые ссылки можно добавить в настройках проекта.</p>
+  </section>
+
+  <section class="section profile-section" id="profile">
+    <div class="section-heading"><div><span class="eyebrow blue">YOUR SPACE</span><h2>Профиль игрока</h2></div></div>
+    <div id="profile-view" class="profile-panel">
+      <div class="avatar large">🍀</div><div class="profile-copy"><h3>Гость LuckyBlox</h3><p>Войди или зарегистрируйся, чтобы создать свой профиль.</p></div>
+      <button class="btn btn-blue" data-open="register">Создать аккаунт</button>
+    </div>
+  </section>
+
+  <section class="section settings-section hidden" id="settings">
+    <div class="section-heading"><div><span class="eyebrow blue">CUSTOMIZE</span><h2>Настройки профиля</h2></div></div>
+    <form id="profile-form" class="form-card">
+      <label>Отображаемое имя<input id="display-name" maxlength="24" required></label>
+      <label>О себе<textarea id="bio" maxlength="160" rows="3" placeholder="Расскажи немного о себе..."></textarea></label>
+      <div><span class="field-label">Аватар</span><div id="avatar-picker" class="avatar-picker"></div></div>
+      <button class="btn btn-blue" type="submit">Сохранить профиль</button>
+      <p id="profile-message" class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="section hidden" id="admin-section">
+    <div class="section-heading"><div><span class="eyebrow blue">STAFF ONLY</span><h2>LuckyBlox Admin</h2></div><span class="admin-pill">🛡️ Администратор</span></div>
+    <div class="admin-panel">
+      <div class="admin-top"><div><h3>Управление пользователями</h3><p>Блокировка аккаунтов и просмотр списка участников.</p></div><button id="refresh-users" class="btn btn-light">Обновить</button></div>
+      <div id="admin-users" class="user-list"><p class="muted">Загрузка...</p></div>
+      <p id="admin-message" class="form-message" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="discord-banner">
+    <div><span class="eyebrow">JOIN THE COMMUNITY</span><h2>Присоединяйся к LuckyBlox</h2><p>Общайся с сообществом в Discord.</p></div>
+    <a class="btn btn-discord" href="https://discord.gg/yMrsYdcRR4" target="_blank" rel="noopener noreferrer">Открыть Discord ↗</a>
+  </section>
+</main>
+
+<footer><div class="wrap footer-inner">
+  <a class="brand footer-brand" href="#home">🍀 LuckyBlox</a>
+  <div class="footer-links"><a href="#home">О нас</a><a href="#rules">Правила</a><a href="https://discord.gg/yMrsYdcRR4" target="_blank" rel="noopener noreferrer">Discord</a><a href="/api/health" target="_blank">Статус серверов</a></div>
+  <p>LuckyBlox — фанатский проект-ревайвл (2021 Era). Не связано с Roblox Corporation.</p>
+</div></footer>
+
+<div class="modal" id="auth-modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="modal-x" id="modal-close" aria-label="Закрыть">×</button>
+    <div class="modal-logo">🍀</div><h2 id="auth-title">Войти в LuckyBlox</h2><p id="auth-subtitle" class="muted">Рады видеть тебя снова!</p>
+    <form id="auth-form">
+      <label>Username<input id="auth-username" autocomplete="username" minlength="3" maxlength="20" required placeholder="Твой username"></label>
+      <label>Пароль<input id="auth-password" type="password" autocomplete="current-password" minlength="10" maxlength="128" required placeholder="Не менее 10 символов"></label>
+      <button id="auth-submit" class="btn btn-blue full" type="submit">Войти</button>
+      <p id="auth-message" class="form-message" aria-live="polite"></p>
+    </form>
+    <p class="switch-auth" id="switch-auth"></p>
+  </div>
+</div>
+</body>
+</html>
